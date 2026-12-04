@@ -1,0 +1,21 @@
+{
+  "name": "ponytail",
+  "displayName": "Ponytail",
+  "version": "5.3.3",
+  "description": "Lazy senior dev mode: forces the smallest, simplest working change (YAGNI, stdlib first, no unrequested abstractions), plus diff review, repo audit, and shortcut-debt skills.",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "Dietrich Gebert",
+    "url": "https://github.com/DietrichGebert"
+  },
+  "homepage": "https://github.com/DietrichGebert/ponytail",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jklau98/ponytail-antigravity"
+  },
+  "suggestedPrompts": [
+    "Review my current uncommitted diff with /ponytail-review",
+    "Audit this repository for bugs, risks, and bloat with /ponytail-audit",
+    "Scan shortcut comments and list technical debt with /ponytail-debt"
+  ]
+}
