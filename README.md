@@ -1,8 +1,10 @@
 # Ponytail for Antigravity
 
+**简体中文** | [English](./README.en.md)
+
 让 **Antigravity** 像一位“怕麻烦但极其靠谱的资深工程师”一样写代码：**能复用就不重写，能用标准库就不装新包，只写刚好解决问题的最少代码**——同时不砍安全校验、错误处理和必要的测试。
 
-> 本仓库基于开源项目 [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)（`v5.4.0`，MIT 协议）面向 **Antigravity** 精简适配：补全了插件卡片元数据、图标与 `rules/AGENTS.md` 全局常驻规则，全套仅 12 个静态文件（约 48 KB），装完即可在 Antigravity 里一键开关。
+> 本仓库基于开源项目 [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)（`v5.4.0`，MIT 协议）面向 **Antigravity** 精简适配：补全了插件卡片元数据、图标与 `rules/AGENTS.md` 全局常驻规则，全套仅 13 个静态文件（约 53 KB），装完即可在 Antigravity 里一键开关。
 
 ---
 
