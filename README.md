@@ -2,7 +2,7 @@
 
 让 **Antigravity** 像一位“怕麻烦但极其靠谱的资深工程师”一样写代码：**能复用就不重写，能用标准库就不装新包，只写刚好解决问题的最少代码**——同时不砍安全校验、错误处理和必要的测试。
 
-> 本仓库基于开源项目 [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)（`v5.3.3`，MIT 协议）面向 **Antigravity** 精简适配：补全了插件卡片元数据、图标与 `rules/AGENTS.md` 全局常驻规则，全套仅 11 个静态文件（约 35 KB），装完即可在 Antigravity 里一键开关。
+> 本仓库基于开源项目 [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)（`v5.4.0`，MIT 协议）面向 **Antigravity** 精简适配：补全了插件卡片元数据、图标与 `rules/AGENTS.md` 全局常驻规则，全套仅 12 个静态文件（约 48 KB），装完即可在 Antigravity 里一键开关。
 
 ---
 
@@ -11,7 +11,7 @@
 1. **平时自动生效的“极简编码约束”**（来自 `rules/AGENTS.md`）
    - 写代码前先看现有代码和调用方，尽量复用，不搞没人要的抽象层、包装类和冗余配置；
    - 每次回复末尾会用 1～2 行交代：跳过/没检查的内容，以及需要注意的风险。
-2. **6 个随时可调用的斜杠命令**（在对话框直接输入即可）：
+2. **7 个随时可调用的斜杠命令**（在对话框直接输入即可）：
 
 | 命令 | 用来干什么（大白话） | 常见用法示例 |
 | :--- | :--- | :--- |
@@ -20,6 +20,7 @@
 | `/ponytail-audit` | 给整个项目做一次全面体检，按严重程度排序列出问题 | `/ponytail-audit` |
 | `/ponytail-debt` | 扫描代码里留下的 `shortcut:` 临时妥协注释，生成技术债清单 | `/ponytail-debt` |
 | `/ponytail-gain` | 查看官方基准测试的精简效果数据卡片（只展示，不改代码） | `/ponytail-gain` |
+| `/ponytail-task-to-pr` | 接收工单/Issue/文字或已有 PR，在独立分支与 worktree 中开发、提 PR 并用全新审查代理循环审查修复直到无问题（仅手动调用、绝不自动合并，依赖已登录的 `gh` CLI） | `/ponytail-task-to-pr #123` |
 | `/ponytail-help` | 查看所有命令与模式说明速查卡 | `/ponytail-help` |
 
 ---
@@ -76,14 +77,14 @@ agy plugin install https://github.com/jklau98/ponytail-antigravity
 
 1. 打开 Antigravity，点击左侧栏的 **Customizations（自定义）** → 切到 **Installed（已安装）**。
 2. 看到 **Ponytail** 且开关为开启状态，就代表安装成功（如果没立刻刷新，新建一个对话或重启 Antigravity 即可）。
-3. **一键开关**：在 **Installed** 页面关闭 **Ponytail**，会同时停用全局常驻规则和 6 个斜杠命令；需要时再打开即可。
+3. **一键开关**：在 **Installed** 页面关闭 **Ponytail**，会同时停用全局常驻规则和 7 个斜杠命令；需要时再打开即可。
 
 ---
 
 ## 常见自定义与问题（FAQ）
 
-**1. 我只想要 6 个 `/ponytail-*` 命令，不想平时每轮对话都被常驻规则约束怎么办？**
-删除插件目录下的 `rules/AGENTS.md` 文件即可，6 个技能命令仍可随时手动调用。
+**1. 我只想要 7 个 `/ponytail-*` 命令，不想平时每轮对话都被常驻规则约束怎么办？**
+删除插件目录下的 `rules/AGENTS.md` 文件即可，7 个技能命令仍可随时手动调用。
 
 **2. 为什么 `/ponytail ultra` 换到新对话后又变回默认模式了？**
 因为 Antigravity 的生命周期钩子格式与 Claude Code 不同，本插件未移植上游的持久化 Hooks 脚本，因此级别切换仅在当前对话内有效。
@@ -99,5 +100,5 @@ agy plugin install https://github.com/jklau98/ponytail-antigravity
 
 ## 开源协议与致谢
 
-- 原始规则与 6 个核心 Skill 来自 [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)（`v5.3.3`）。
+- 原始规则与 7 个核心 Skill 来自 [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)（`v5.4.0`）。
 - 本仓库沿用原项目 **MIT License**，详见 [LICENSE](LICENSE)。

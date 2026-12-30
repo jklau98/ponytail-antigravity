@@ -1,8 +1,8 @@
 {
   "name": "ponytail",
   "displayName": "Ponytail",
-  "version": "5.3.3",
-  "description": "Lazy senior dev mode: forces the smallest, simplest working change (YAGNI, stdlib first, no unrequested abstractions), plus diff review, repo audit, and shortcut-debt skills.",
+  "version": "5.4.0",
+  "description": "Lazy senior dev mode: forces the smallest, simplest working change (YAGNI, stdlib first, no unrequested abstractions), plus diff review, repo audit, shortcut-debt, and task-to-PR workflow skills.",
   "logo": "assets/logo.png",
   "author": {
     "name": "Dietrich Gebert",
